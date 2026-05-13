@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Media Guard - Deepfake Detector",
+  "version": "1.0.0",
+  "description": "Detect AI-generated deepfakes in videos, images, and audio files using advanced multimodal analysis",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://127.0.0.1:5000/*",
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
